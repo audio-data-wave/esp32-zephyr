@@ -1,0 +1,2 @@
+- Board: ESP-32
+- Enable: BLE, TCP stack for a WS application, ADC port for microphone input
